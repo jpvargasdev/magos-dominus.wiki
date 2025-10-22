@@ -38,18 +38,15 @@ Running rootless makes Magos ideal for:
 ### Example Workflow
 
 ``` bash
-# 1. Clone your GitOps repo
-git clone git@github.com:you/gitops.git
-
-# 2. Place your .env and Age keys
+# 1. Place your .env and Age keys
 mkdir -p ~/.local/share/magos
 cp .env ~/.local/share/magos/.env
 cp administratus.pem ~/.local/share/magos/
 
-# 3. Enable the systemd service
+# 2. Enable the systemd service
 systemctl --user enable --now magos.service
 
-# 4. Watch it reconcile!
+# 3. Watch it running and reconcile!
 journalctl --user -fu magos
 ```
 
