@@ -38,7 +38,7 @@ Running rootless makes Magos ideal for:
 ### Example Workflow
 
 ``` bash
-# 1. Place your .env and Age keys
+# 1. Place your .env for configuration, Age keys for encryption, github action pem for authentication
 mkdir -p ~/.local/share/magos
 cp .env ~/.local/share/magos/.env
 cp github_app.pem ~/.local/share/magos/
