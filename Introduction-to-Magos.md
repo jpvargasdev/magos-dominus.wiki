@@ -41,6 +41,7 @@ Running rootless makes Magos ideal for:
 # 1. Place your .env for configuration, Age keys for encryption, github action pem for authentication
 mkdir -p ~/.local/share/magos
 cp .env ~/.local/share/magos/.env
+cp sops/keys.txt sops/keys.txt
 cp github_app.pem ~/.local/share/magos/
 
 # 2. Enable the systemd service
